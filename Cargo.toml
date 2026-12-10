@@ -1,6 +1,6 @@
 [package]
 name = "morus"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2018"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "MORUS-1280-128 authenticated encryption (AEAD) in pure Rust, with in-place APIs and no_std support"
