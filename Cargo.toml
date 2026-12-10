@@ -9,6 +9,7 @@ license = "MIT"
 repository = "https://github.com/jedisct1/rust-morus"
 categories = ["no-std", "cryptography"]
 readme = "README.md"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dev-dependencies]
 benchmark-simple = "0.1.11"
